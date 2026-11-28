@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.150.1</title>
+      <pubDate>Sat, 28 Nov 2026 14:19:46 -0600</pubDate>
+      <sparkle:version>202611281402</sparkle:version>
+      <sparkle:shortVersionString>1.150.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Continuum: The Glow Project's circle is back (8 children drew 7); search keeps every match in view and only zooms deeper as you type; autofill prefers vault words over code symbols.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.150.1/Tesseract-1.150.1.dmg" length="69792063" type="application/octet-stream" sparkle:edSignature="JpizhmXJj1DK99RdloSFIWWeITbWYr98yKCZsyr/NZUugHQL9GVtO0u5ug5g/EEdu951ZINEIk14RAa3EQfoCA==" />
+    </item>
+    <item>
       <title>Version 1.150.0</title>
       <pubDate>Sat, 28 Nov 2026 09:27:08 -0600</pubDate>
       <sparkle:version>202611280914</sparkle:version>
