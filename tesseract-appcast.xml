@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.151.0</title>
+      <pubDate>Sat, 28 Nov 2026 17:33:11 -0600</pubDate>
+      <sparkle:version>202611281721</sparkle:version>
+      <sparkle:shortVersionString>1.151.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Each Being's area now mirrors its folder: Today, Soul, Memory, Knowledge, Expertise, Workspace and Heart, on Mac and iPhone. Edit Soul files with undo, clear open loops, close promises, correct or forget beliefs, revert dreams and run exams. New Household space (Commons, promises, schedules, roster, bonds), Stack parts (socket, gates, helpers, versions), and short guide tips you can replay or switch off in Settings. Needs Celestia 1.100.0.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.151.0/Tesseract-1.151.0.dmg" length="70265094" type="application/octet-stream" sparkle:edSignature="w5lI8+P9DzjK/9C/ZvT3NIzJxAmneMN6GeApCA0ngIo52qflhacD9wd4U97/IiZ7GmLin8o45dugTwU7I6IcCg==" />
+    </item>
+    <item>
       <title>Version 1.150.1</title>
       <pubDate>Sat, 28 Nov 2026 14:19:46 -0600</pubDate>
       <sparkle:version>202611281402</sparkle:version>
