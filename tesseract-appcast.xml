@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.161.0</title>
+      <pubDate>Sun, 29 Nov 2026 10:19:31 -0600</pubDate>
+      <sparkle:version>202611291005</sparkle:version>
+      <sparkle:shortVersionString>1.161.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>T3a-K-T6 goal review: Retry keeps your draft and can't drop the next message; unread dot on iPhone</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.161.0/Tesseract-1.161.0.dmg" length="70560426" type="application/octet-stream" sparkle:edSignature="Nd9EaOVFVMk1vhEva+3k2vsRORBEMHhIP9P08U7bP5n0M++GcGtV4u/mhaBp41Ww8bXG6l7KMJil3X+WUvJOAA==" />
+    </item>
+    <item>
       <title>Version 1.160.0</title>
       <pubDate>Sun, 29 Nov 2026 06:19:38 -0600</pubDate>
       <sparkle:version>202611290601</sparkle:version>
