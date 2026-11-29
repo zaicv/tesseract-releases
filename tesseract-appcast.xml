@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.154.0</title>
+      <pubDate>Sat, 28 Nov 2026 23:47:03 -0600</pubDate>
+      <sparkle:version>202611282335</sparkle:version>
+      <sparkle:shortVersionString>1.154.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Two windows or panes on one app now keep their own place: Clio pages and finder, Spectra tabs and search. Money shows one set of figures everywhere. An unsent message is kept even if the app quits.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.154.0/Tesseract-1.154.0.dmg" length="70419824" type="application/octet-stream" sparkle:edSignature="7f5vxf1l1Yh2fFHUg3/R2ERZdy5E4aIq8HGWJP54sQasHhrFbsOapIOr2/9Cr9v0QaaPvLu+gU9KlAw2f/uKAw==" />
+    </item>
+    <item>
       <title>Version 1.153.0</title>
       <pubDate>Sat, 28 Nov 2026 22:58:56 -0600</pubDate>
       <sparkle:version>202611282242</sparkle:version>
