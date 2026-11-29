@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.160.0</title>
+      <pubDate>Sun, 29 Nov 2026 06:19:38 -0600</pubDate>
+      <sparkle:version>202611290601</sparkle:version>
+      <sparkle:shortVersionString>1.160.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Clio comes back to the note you had open after a restart. In a split, Clio's keyboard shortcuts act only on the side you are in.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.160.0/Tesseract-1.160.0.dmg" length="70559127" type="application/octet-stream" sparkle:edSignature="refH80R14X4/UtX2DYX9XbQ0VFowf/CACzTBdC7DTN3o5WxxD9mMuHIqTARnkF1kgxna8lvecsZaXMK04BerDA==" />
+    </item>
+    <item>
       <title>Version 1.159.0</title>
       <pubDate>Sun, 29 Nov 2026 05:36:37 -0600</pubDate>
       <sparkle:version>202611290520</sparkle:version>
