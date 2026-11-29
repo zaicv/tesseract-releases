@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.159.0</title>
+      <pubDate>Sun, 29 Nov 2026 05:36:37 -0600</pubDate>
+      <sparkle:version>202611290520</sparkle:version>
+      <sparkle:shortVersionString>1.159.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>The checklist (T6): rename, pin, archive and delete conversations on any device; fork from a message, or edit and resend it; search everything ever said (⌘K); unread dots; real titles. Needs Celestia 1.104.0.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.159.0/Tesseract-1.159.0.dmg" length="70553315" type="application/octet-stream" sparkle:edSignature="Zr61sO4VnVSEMnJM21zkTf7e6+k5VjOIpSUjSgmlKnlqlMJ738H2ADUOfXj/YIoq79FyDroLGc6dXV7Poc7HAw==" />
+    </item>
+    <item>
       <title>Version 1.158.0</title>
       <pubDate>Sun, 29 Nov 2026 02:48:55 -0600</pubDate>
       <sparkle:version>202611290228</sparkle:version>
