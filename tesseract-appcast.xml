@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.158.0</title>
+      <pubDate>Sun, 29 Nov 2026 02:48:55 -0600</pubDate>
+      <sparkle:version>202611290228</sparkle:version>
+      <sparkle:shortVersionString>1.158.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>One client object (K): every typed message has an ID made on the device, so a shaky link can't lose or double it; a failed send stays as a bubble with Retry and Edit; threads open from the saved copy when home is away; a notification's Allow answers at once; orbs follow what a Being is doing. Needs Celestia 1.103.0 for all of it.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.158.0/Tesseract-1.158.0.dmg" length="70483098" type="application/octet-stream" sparkle:edSignature="xxIcrJ2JPIXTp/zzxQ2JTQZDk8bDrUbrn6CIdKRGruViwpdyF9owuCnxQQTl+ZTbpGeKZCFk4L12sp+OAY+TCA==" />
+    </item>
+    <item>
       <title>Version 1.157.0</title>
       <pubDate>Sun, 29 Nov 2026 01:53:21 -0600</pubDate>
       <sparkle:version>202611290130</sparkle:version>
