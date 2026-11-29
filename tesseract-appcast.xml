@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.157.0</title>
+      <pubDate>Sun, 29 Nov 2026 01:53:21 -0600</pubDate>
+      <sparkle:version>202611290130</sparkle:version>
+      <sparkle:shortVersionString>1.157.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>One list now declares every app, so each shows up in its agent's workspace, the dock, the Apps gallery, voice and the iPhone from one place. A thread you had scrolled up in reopens where you were reading, even after the app quits.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.157.0/Tesseract-1.157.0.dmg" length="70408130" type="application/octet-stream" sparkle:edSignature="nsATZe/8bXYP0Rjsoa3VMBCr8B7PuCVFsf3iE0Tp6BD8HOMtEeWpScQlAa4maA4808wHsW3EMrKBAr6y1W+LAQ==" />
+    </item>
+    <item>
       <title>Version 1.155.0</title>
       <pubDate>Sun, 29 Nov 2026 00:56:48 -0600</pubDate>
       <sparkle:version>202611290045</sparkle:version>
