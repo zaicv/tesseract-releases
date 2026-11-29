@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.152.0</title>
+      <pubDate>Sat, 28 Nov 2026 20:27:20 -0600</pubDate>
+      <sparkle:version>202611282016</sparkle:version>
+      <sparkle:shortVersionString>1.152.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Cerebro: drag the sidebar's edge to resize it, and the right pane's the same way. Double-click an edge to reset; the width is remembered.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.152.0/Tesseract-1.152.0.dmg" length="70267412" type="application/octet-stream" sparkle:edSignature="bggSJd/PeUWLi2erjH+z7+hAxSMDfkCxayTpX8VbZlT+Zvr2yaQnHJeNTiSN981Hel89f1pFFg+KTRwWV6j/DA==" />
+    </item>
+    <item>
       <title>Version 1.151.0</title>
       <pubDate>Sat, 28 Nov 2026 17:33:11 -0600</pubDate>
       <sparkle:version>202611281721</sparkle:version>
