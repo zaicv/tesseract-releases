@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.170.0</title>
+      <pubDate>Sat, 05 Dec 2026 13:58:33 -0600</pubDate>
+      <sparkle:version>202612051345</sparkle:version>
+      <sparkle:shortVersionString>1.170.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>One way in to talking: a typed message with spoken replies is now a conversation, and announcements wait until you finish talking.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.170.0/Tesseract-1.170.0.dmg" length="71336713" type="application/octet-stream" sparkle:edSignature="SLb+gx4JrFq1CcIahlUnPjLtlUoQA7w71UbwY+DetZiN+I3It3rEPCp43XtNMwbNhKroJV0h6cJTPgoC2RwmAA==" />
+    </item>
+    <item>
       <title>Version 1.169.0</title>
       <pubDate>Sat, 05 Dec 2026 12:37:47 -0600</pubDate>
       <sparkle:version>202612051227</sparkle:version>
