@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.165.0</title>
+      <pubDate>Fri, 04 Dec 2026 23:13:08 -0600</pubDate>
+      <sparkle:version>202612042301</sparkle:version>
+      <sparkle:shortVersionString>1.165.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Cerebro: threads live with each Being; search finds words inside conversations; source chips under checked answers; fork from a thread row; a thread's mic talks in that thread; iPhone list and composer polish (contract 28)</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.165.0/Tesseract-1.165.0.dmg" length="71226288" type="application/octet-stream" sparkle:edSignature="K8vFAPjHCAwEIHS41PmkxB8PN7Z7mdveqeXJiGxkNEKnKTbE4GYtdCzpd6+IxNYRSA/UWFsJx0lMpyDKJOWhDg==" />
+    </item>
+    <item>
       <title>Version 1.164.0</title>
       <pubDate>Sun, 29 Nov 2026 21:01:44 -0600</pubDate>
       <sparkle:version>202611292041</sparkle:version>
