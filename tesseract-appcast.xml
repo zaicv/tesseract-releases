@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.172.0</title>
+      <pubDate>Sun, 06 Dec 2026 03:20:43 -0600</pubDate>
+      <sparkle:version>202612060309</sparkle:version>
+      <sparkle:shortVersionString>1.172.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Reach: a Being can show a live piece of an app (your list, your calendar, the month's money, your sleep) right in a conversation, in Cerebro, the app panes and the orb's panel, on the Mac and the iPhone. It says when it was shown and keeps what it was drawn from; you use it as if you were in the app. A Being can open an app on the screen you are using, and tells what you are looking at. Money, Energia, Clio and Career panes no longer read tool names.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.172.0/Tesseract-1.172.0.dmg" length="71469947" type="application/octet-stream" sparkle:edSignature="sBXFrar4ZCstb7CBHq99OorvX049w+h5XKQw2dst9rDGvEavne3nNvHIYYr5lvDkiDyjcyZ8Z5piYJONq7a+Cw==" />
+    </item>
+    <item>
       <title>Version 1.171.0</title>
       <pubDate>Sat, 05 Dec 2026 14:50:45 -0600</pubDate>
       <sparkle:version>202612051439</sparkle:version>
