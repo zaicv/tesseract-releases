@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.179.0</title>
+      <pubDate>Mon, 07 Dec 2026 17:18:41 -0600</pubDate>
+      <sparkle:version>202612071707</sparkle:version>
+      <sparkle:shortVersionString>1.179.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Money, Today and Vault widgets in the bar; System ▸ Vault; shortcut editor; Handoff; Projects under Cerebro.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.179.0/Tesseract-1.179.0.dmg" length="72596248" type="application/octet-stream" sparkle:edSignature="m0lTBF4HU0q+b7NEPuDa1WQ9kfWMSKXS5NXAsFqsK3b8sjekMmFPc3s/k6nf41bXnBtma0HcEVqCREqqbeiAAA==" />
+    </item>
+    <item>
       <title>Version 1.178.0</title>
       <pubDate>Mon, 07 Dec 2026 16:44:08 -0600</pubDate>
       <sparkle:version>202612071630</sparkle:version>
