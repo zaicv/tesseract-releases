@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.173.0</title>
+      <pubDate>Sun, 06 Dec 2026 18:24:10 -0600</pubDate>
+      <sparkle:version>202612061811</sparkle:version>
+      <sparkle:shortVersionString>1.173.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>The TVA space: go back in time on any file (the depth stack), the Spine, the schedules; your own GitHub in Tesseract (repositories, hunk staging, commits, branches, merges, history as lanes, blame, cited search); the world tree on the Continuum's canvas; the Revival app. Needs Celestia 1.119.0.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.173.0/Tesseract-1.173.0.dmg" length="72061662" type="application/octet-stream" sparkle:edSignature="q2mYRnyz9lvRBuNP1Op+75EUPeoKCJdf0ng95xECVc+QcY16hhae2obzc2gg0928zrg+0VD3VSIcw7n5ev1DCw==" />
+    </item>
+    <item>
       <title>Version 1.172.0</title>
       <pubDate>Sun, 06 Dec 2026 03:20:43 -0600</pubDate>
       <sparkle:version>202612060309</sparkle:version>
