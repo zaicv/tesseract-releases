@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.176.0</title>
+      <pubDate>Mon, 07 Dec 2026 15:04:46 -0600</pubDate>
+      <sparkle:version>202612071450</sparkle:version>
+      <sparkle:shortVersionString>1.176.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Faster: small orbs hold still until busy or hovered, which frees about a full core on Home and agent pages. New in developer mode: Edith, Jarvis's performance dashboard.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.176.0/Tesseract-1.176.0.dmg" length="72267118" type="application/octet-stream" sparkle:edSignature="CJyI3xJNpU1ajuUgrnDRbIKygrS1vzzrZ184wQC/CAmLaByjnjHnPv6nrd56WZhWvF46f49hg7chsYoFX2/UBA==" />
+    </item>
+    <item>
       <title>Version 1.175.0</title>
       <pubDate>Sun, 06 Dec 2026 21:57:01 -0600</pubDate>
       <sparkle:version>202612062143</sparkle:version>
