@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.185.0</title>
+      <pubDate>Tue, 08 Dec 2026 02:43:05 -0600</pubDate>
+      <sparkle:version>202612080232</sparkle:version>
+      <sparkle:shortVersionString>1.185.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Vault view can sync to cloud. The command palette lists agents only and finds a command typed by its full title.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.185.0/Tesseract-1.185.0.dmg" length="72791654" type="application/octet-stream" sparkle:edSignature="75MOiHjQEZA5Ev7UNH8MULK1NSOIbfVxcwkmlXBksf9J0ZOr13TE2Ba7q/0vPQmjGyHNjoECqeCvjYsJR4uGCw==" />
+    </item>
+    <item>
       <title>Version 1.184.0</title>
       <pubDate>Tue, 08 Dec 2026 01:54:33 -0600</pubDate>
       <sparkle:version>202612080143</sparkle:version>
