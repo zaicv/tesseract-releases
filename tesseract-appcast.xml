@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.188.0</title>
+      <pubDate>Tue, 08 Dec 2026 13:12:59 -0600</pubDate>
+      <sparkle:version>202612081301</sparkle:version>
+      <sparkle:shortVersionString>1.188.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Being pages in four tabs around the orb. Control Center: Do Not Disturb, voice volume and pace, what is running. Ask Phoebe to open anything: your lists, threads and every screen.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.188.0/Tesseract-1.188.0.dmg" length="72664809" type="application/octet-stream" sparkle:edSignature="OfeAioSYv/51aOFLDP42xyLYybigMbmlcZsy+HGuf271RnKfMARjBBM1gBcSxCBsbpAtTwYCrd+Df0+qM+wkCw==" />
+    </item>
+    <item>
       <title>Version 1.187.0</title>
       <pubDate>Tue, 08 Dec 2026 11:03:55 -0600</pubDate>
       <sparkle:version>202612081052</sparkle:version>
