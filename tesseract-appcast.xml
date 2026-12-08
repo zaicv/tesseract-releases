@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.187.0</title>
+      <pubDate>Tue, 08 Dec 2026 11:03:55 -0600</pubDate>
+      <sparkle:version>202612081052</sparkle:version>
+      <sparkle:shortVersionString>1.187.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>A Mac-style menu bar: switcher, current Being, Beings and Commons menus, Control Center and Quick Chat. The bar is clear and takes on the app under it, and can fade when idle. Aether folded into Cerebro. Undo per split pane. UI overlaps fixed.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.187.0/Tesseract-1.187.0.dmg" length="72614977" type="application/octet-stream" sparkle:edSignature="xGM5Xyy75It9Vhp+6j4pDhdApE9xtaTn9iDhXyXPFBnB7jrI/pUcD7MEmGFDpRsOZoO/L9isgIU8n0a6cXK4Aw==" />
+    </item>
+    <item>
       <title>Version 1.186.0</title>
       <pubDate>Tue, 08 Dec 2026 07:33:55 -0600</pubDate>
       <sparkle:version>202612080722</sparkle:version>
