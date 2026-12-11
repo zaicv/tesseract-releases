@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.194.0</title>
+      <pubDate>Fri, 11 Dec 2026 16:24:45 -0600</pubDate>
+      <sparkle:version>202612111613</sparkle:version>
+      <sparkle:shortVersionString>1.194.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>The Mac window is rebuilt the way native Mac apps are: each side, section and app is its own view, the split is a real split view, and each window's state lives in models instead of one big view. Clicks cost what the new screen needs: switching sections, apps and sides is 2.6 to 3.5 times faster on the MacBook, and rest CPU is lower. The Stack lights and the thinking glyph animate off the main graph, and Skills paints its saved list at once.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.194.0/Tesseract-1.194.0.dmg" length="73087671" type="application/octet-stream" sparkle:edSignature="1uBJ/9H+avp9zdAPEDGFrk8s8HRARnn7dclhoP5di3GYJKX3+eFKHeiPJtrbU+V9iucFgXRLRhV6+hAsZMhaCw==" />
+    </item>
+    <item>
       <title>Version 1.193.0</title>
       <pubDate>Fri, 11 Dec 2026 09:02:03 -0600</pubDate>
       <sparkle:version>202612110850</sparkle:version>
