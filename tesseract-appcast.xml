@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.193.0</title>
+      <pubDate>Fri, 11 Dec 2026 09:02:03 -0600</pubDate>
+      <sparkle:version>202612110850</sparkle:version>
+      <sparkle:shortVersionString>1.193.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Speed round: Mission Control's picture no longer taken on every click, Clio and the roster stop refetching on unrelated changes, Cerebro dividers save once on release, one Loading indicator, a release speed gate and a Stack Speed light.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.193.0/Tesseract-1.193.0.dmg" length="73044567" type="application/octet-stream" sparkle:edSignature="opGXcHmryY9dm3igPZCDypCl+Dzre5aEqcAqavrS+5Rzrjt5zZkMzz/tupz+lOeIPUJ9H00j7q2JAPcRlehWBA==" />
+    </item>
+    <item>
       <title>Version 1.192.0</title>
       <pubDate>Thu, 10 Dec 2026 18:57:50 -0600</pubDate>
       <sparkle:version>202612101845</sparkle:version>
