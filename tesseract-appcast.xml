@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.192.0</title>
+      <pubDate>Thu, 10 Dec 2026 18:57:50 -0600</pubDate>
+      <sparkle:version>202612101845</sparkle:version>
+      <sparkle:shortVersionString>1.192.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Faster Debug iteration for development (hot-reload helper, explicit types in slow-to-compile views); no behaviour change. Shipped through the new deploy-and-watch.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.192.0/Tesseract-1.192.0.dmg" length="73015075" type="application/octet-stream" sparkle:edSignature="5wr9sbhJHLscZ8sXLfQ1wmri/eoxvln60K9feRYqwzLZLQvMBUoGvpKHfmEaV+JoR1H01kUeJoHEbzVGSIIgBA==" />
+    </item>
+    <item>
       <title>Version 1.191.0</title>
       <pubDate>Thu, 10 Dec 2026 10:08:10 -0600</pubDate>
       <sparkle:version>202612100955</sparkle:version>
