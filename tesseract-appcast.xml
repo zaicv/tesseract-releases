@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.197.0</title>
+      <pubDate>Sat, 19 Dec 2026 11:41:57 -0600</pubDate>
+      <sparkle:version>202612191133</sparkle:version>
+      <sparkle:shortVersionString>1.197.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Intersect Vaults: drop any file into a Being's Intersect and it goes straight in; the garden shows Delphi's index of it.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.197.0/Tesseract-1.197.0.dmg" length="76675689" type="application/octet-stream" sparkle:edSignature="5cH3KAPQG1vH01yZ2V4LjFNcbUrXBmEWnd75/swco7NuQ4AuAodxSmQLDk9zahJyVTfXE1j4sduvr/YIfuFgBQ==" />
+    </item>
+    <item>
       <title>Version 1.196.0</title>
       <pubDate>Sat, 19 Dec 2026 02:45:07 -0600</pubDate>
       <sparkle:version>202612190237</sparkle:version>
