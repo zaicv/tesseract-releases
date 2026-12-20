@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.202.0</title>
+      <pubDate>Sun, 20 Dec 2026 17:22:14 -0600</pubDate>
+      <sparkle:version>202612201642</sparkle:version>
+      <sparkle:shortVersionString>1.202.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>iPhone feel: Ask is a locked void (things materialise in the middle and recede, the microphone is open while it is, pull down for earlier moments); one thread across Beings with a seam where they change; search asks the Continuum route first (vault, threads, apps, the media library); an Inbox tab with Approve, Stop and Do Not Disturb; Home page with a fix on what is red; the phone keeps your place inside an app; Dynamic Type; Spotlight, Siri and Share for Beings</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.202.0/Tesseract-1.202.0.dmg" length="78370716" type="application/octet-stream" sparkle:edSignature="tPfvue3txaYbO5eJuWsj9zb0M+/79j3shuepcwh9WPE9ghG3FCyagR327P7nS4aGUkS67WTbJXVtGGmWHOaQDQ==" />
+    </item>
+    <item>
       <title>Version 1.201.0</title>
       <pubDate>Sun, 20 Dec 2026 13:16:57 -0600</pubDate>
       <sparkle:version>202612201239</sparkle:version>
