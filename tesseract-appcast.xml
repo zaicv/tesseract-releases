@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.204.0</title>
+      <pubDate>Mon, 21 Dec 2026 01:18:57 -0600</pubDate>
+      <sparkle:version>202612210101</sparkle:version>
+      <sparkle:shortVersionString>1.204.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Ask void, finished: replies to grounded questions are held behind the gate swirl until checked (one rewrite, 12 s cap, then marked unchecked), a dial step shows a still of each element and a tap opens it live, the Being's orb goes to the rows it changes in Apollo lists, flies to a cited passage, and a Plex title with no subtitle time lands as a card with Play</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.204.0/Tesseract-1.204.0.dmg" length="78391049" type="application/octet-stream" sparkle:edSignature="eKXK65fIukwgnWlhC+zdSjyGUdYtYFTPVTT4FGvhffdgxMMsHmcHirq5aTR3jC9x8qF8os4ZsSJSoH6ZeYPIBA==" />
+    </item>
+    <item>
       <title>Version 1.203.0</title>
       <pubDate>Mon, 21 Dec 2026 00:31:02 -0600</pubDate>
       <sparkle:version>202612210004</sparkle:version>
