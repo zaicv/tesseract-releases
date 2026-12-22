@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.205.1</title>
+      <pubDate>Tue, 22 Dec 2026 12:51:00 -0600</pubDate>
+      <sparkle:version>202612221240</sparkle:version>
+      <sparkle:shortVersionString>1.205.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Cerebro native: the thread is fast and looks like Claude on the Mac and the iPhone (plain Claude in a Being's own folder runs behind a switch), a Stop that stops, messages that are never lost or doubled, short threads start at the top, the composer and sheets match Claude's, and the search and memory fixes from home</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.205.1/Tesseract-1.205.1.dmg" length="78681790" type="application/octet-stream" sparkle:edSignature="gs9ySFY/jQQMu4XfAFg5Hn7xgT/8CK5bLhHrgimjrWrA6Hn8nvC0D5SFset/0uSVSygA+5/xQFyo9MEx9Z+sCw==" />
+    </item>
+    <item>
       <title>Version 1.204.0</title>
       <pubDate>Mon, 21 Dec 2026 01:18:57 -0600</pubDate>
       <sparkle:version>202612210101</sparkle:version>
