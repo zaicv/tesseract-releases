@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.208.0</title>
+      <pubDate>Thu, 24 Dec 2026 15:45:11 -0600</pubDate>
+      <sparkle:version>202612241533</sparkle:version>
+      <sparkle:shortVersionString>1.208.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Pandora in Clio: who wrote each line, seals and put back; saves change only what you changed. Ask's mic shuts while a Being speaks, and Play uses their voices.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.208.0/Tesseract-1.208.0.dmg" length="80372496" type="application/octet-stream" sparkle:edSignature="Wu7Sw6k79nkk2HZQe9a9FZ0+bPPTBJ60mC7j9Ch7nBUOkR/bHvQ4rs4btqsVq4rikgqnnjKf3ySXMffqcHdKCA==" />
+    </item>
+    <item>
       <title>Version 1.207.0</title>
       <pubDate>Thu, 24 Dec 2026 00:38:27 -0600</pubDate>
       <sparkle:version>202612240027</sparkle:version>
