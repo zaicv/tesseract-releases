@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.206.0</title>
+      <pubDate>Wed, 23 Dec 2026 19:49:22 -0600</pubDate>
+      <sparkle:version>202612231938</sparkle:version>
+      <sparkle:shortVersionString>1.206.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>A Being's memory, on the iPhone: a Memory tab with Knowledge, About You and Itself. See what it knows about you in your own words, edit it, pin it to one or more Beings, put it away, and open the moment you said it. Add files, photos, scans and links to a Being's library. A Being's home is the living orb again, with Settings as the gear at the top. The Mac shows the same memory in the screens it has. New memory stays off until home switches it on.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.206.0/Tesseract-1.206.0.dmg" length="80096272" type="application/octet-stream" sparkle:edSignature="fdB1j26pnenljixP6DnsG14unP0Fk/jd7zVjUqTJi4gQd2al4wrQgJhljAYxZIe6K3pUtvCxjwBZ1THkUinpAQ==" />
+    </item>
+    <item>
       <title>Version 1.205.1</title>
       <pubDate>Tue, 22 Dec 2026 12:51:00 -0600</pubDate>
       <sparkle:version>202612221240</sparkle:version>
