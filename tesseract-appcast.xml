@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.209.0</title>
+      <pubDate>Fri, 25 Dec 2026 05:58:02 -0600</pubDate>
+      <sparkle:version>202612250548</sparkle:version>
+      <sparkle:shortVersionString>1.209.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Clio: the editor's round 2 (typing saves, lists and toggles fixes, Names colours words), Cerebro's mic icon, Pandora's card, and the home's new folders and marks for the phone.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.209.0/Tesseract-1.209.0.dmg" length="80702771" type="application/octet-stream" sparkle:edSignature="17cj2mRi6NUuMEWHLbJdOeb8lq+4sU2JleLeFKK5BaIVCXbT7Eka9rOFOrHiOPi3vWW7zMWhBFrRfvlxnLEqAQ==" />
+    </item>
+    <item>
       <title>Version 1.208.0</title>
       <pubDate>Thu, 24 Dec 2026 15:45:11 -0600</pubDate>
       <sparkle:version>202612241533</sparkle:version>
