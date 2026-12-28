@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.210.0</title>
+      <pubDate>Mon, 28 Dec 2026 10:25:06 -0600</pubDate>
+      <sparkle:version>202612281016</sparkle:version>
+      <sparkle:shortVersionString>1.210.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Jarvis: his builders sit under his chat with a live card, Answer and Stop; a closing box with answers to press; linked repos and projects with more than one folder, any Being in them; memory cards with your words and Claude's reading; pictures shown in the chat; each chat's usage meter reads its own login, and its context until home can say.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.210.0/Tesseract-1.210.0.dmg" length="81563061" type="application/octet-stream" sparkle:edSignature="VuFxtGBCcidOfrlrRPKEjIgGjOP3lnm4PEijj7FhEzAU6KHbFzHYAz0ddH3YIs2lLJAmszpfqFqLI175HMR9Bw==" />
+    </item>
+    <item>
       <title>Version 1.209.0</title>
       <pubDate>Fri, 25 Dec 2026 05:58:02 -0600</pubDate>
       <sparkle:version>202612250548</sparkle:version>
