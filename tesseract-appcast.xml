@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.211.0</title>
+      <pubDate>Mon, 28 Dec 2026 19:19:49 -0600</pubDate>
+      <sparkle:version>202612281909</sparkle:version>
+      <sparkle:shortVersionString>1.211.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Open Markdown files in Clio from Finder (right-click, Open With, Tesseract). Saving keeps a file's tags, permissions and aliases. Undo after opening a page no longer brings back another page, and editing a page with a picture or hidden HTML no longer damages it.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.211.0/Tesseract-1.211.0.dmg" length="81600181" type="application/octet-stream" sparkle:edSignature="riMRSA8SmL+Imp4LC3grqbgvpODyeCzRAduEB8jZHGIEMbV+090IKaWHK+IVN2mRvysI49LeksRWh/jzUnjpBg==" />
+    </item>
+    <item>
       <title>Version 1.210.0</title>
       <pubDate>Mon, 28 Dec 2026 10:25:06 -0600</pubDate>
       <sparkle:version>202612281016</sparkle:version>
