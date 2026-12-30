@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.214.0</title>
+      <pubDate>Wed, 30 Dec 2026 01:24:04 -0600</pubDate>
+      <sparkle:version>202612300107</sparkle:version>
+      <sparkle:shortVersionString>1.214.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Pictures a Being looked at show as pictures, delivered files open from anywhere, and you choose what lies behind a chat: gray, the Being's tint or its living orb (Settings, Cerebro).</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.214.0/Tesseract-1.214.0.dmg" length="82049639" type="application/octet-stream" sparkle:edSignature="4ttX69uVaVYuPpCt6arO3yzhFNNPhq3mY6M3jB1KNwTBVjMGuNY85b8s2iewbqgrvAagOoI4wJ6NlaR8aUm7DA==" />
+    </item>
+    <item>
       <title>Version 1.213.0</title>
       <pubDate>Tue, 29 Dec 2026 22:41:30 -0600</pubDate>
       <sparkle:version>202612292221</sparkle:version>
