@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.215.1</title>
+      <pubDate>Fri, 01 Jan 2027 12:11:36 -0600</pubDate>
+      <sparkle:version>202701011202</sparkle:version>
+      <sparkle:shortVersionString>1.215.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>The iPhone's last weeks, on the Mac: Muse, Harmonia, Studio, Spectra's new look, Activity, a new Search, and Ask. Holding ⌃⌥P still talks to Phoebe; a single press now opens Ask. Tesseract no longer gets stuck looking for home when it opens on a chat.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.215.1/Tesseract-1.215.1.dmg" length="90152217" type="application/octet-stream" sparkle:edSignature="wxsow3/IxDoW5WCpeoZQUIkeUu3sTZFR4FUDtToWIGlF62xdJ3OS5i27uoj413CHUBWwHgHwhdG01wlSsngzDA==" />
+    </item>
+    <item>
       <title>Version 1.214.0</title>
       <pubDate>Wed, 30 Dec 2026 01:24:04 -0600</pubDate>
       <sparkle:version>202612300107</sparkle:version>
