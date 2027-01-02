@@ -5,6 +5,15 @@
     <description>The AIOS — a client to Celestia.</description>
     <language>en</language>
     <item>
+      <title>Version 1.216.0</title>
+      <pubDate>Sat, 02 Jan 2027 04:52:53 -0600</pubDate>
+      <sparkle:version>202701020441</sparkle:version>
+      <sparkle:shortVersionString>1.216.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Ask is one conversation with any Being: it keeps every word, sends only when you tap, and shows films, songs and what was done. Activity shows each job's real progress, with the film's poster filling as it arrives and a build's parts turning solid. You choose both looks in Settings, General, under Activity. Phoebe knows what is running.</description>
+      <enclosure url="https://github.com/zaicv/tesseract-releases/releases/download/tesseract-v1.216.0/Tesseract-1.216.0.dmg" length="90634521" type="application/octet-stream" sparkle:edSignature="YgGfhXNgSJLfFAX8EDT94bswu6G3uG6xnYv+y9ztDFs3HEgWZ51C0KD5cOQohyTOu49g3h4ixyJ3ZaUxaE/OAw==" />
+    </item>
+    <item>
       <title>Version 1.215.1</title>
       <pubDate>Fri, 01 Jan 2027 12:11:36 -0600</pubDate>
       <sparkle:version>202701011202</sparkle:version>
